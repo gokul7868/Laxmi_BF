@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unga Best Friend Epadi Patavanga?</title>
+<meta name="claude:search" content="A sky blue and white interactive friendship tribute for a best friend named Gokul. Tap through questions, check a name gate, see round progress rings that fill past 100, flip favorite cards, tick qualities, and upload a photo in a polaroid frame.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eaf6ff;--card:#ffffff;--line:#cfe8fb;--tx:#0b3a5c;--sub:#5b86a6;--ac:#1593ee;--ac2:#38b6ff;--ac3:#8fe0ff;--bar:#e2f3fe;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;font-family:Poppins,"Segoe UI",system-ui,sans-serif;color:var(--tx);background:linear-gradient(180deg,#d6efff 0%,#f4fbff 55%,#ffffff 100%);display:flex;align-items:center;justify-content:center;padding:16px;overflow-x:hidden}
+.card{width:100%;max-width:540px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 22px;box-shadow:0 18px 50px #1593ee26;animation:pop .6s ease}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}}
+h1{font-size:1.45rem;margin:0 0 16px;line-height:1.35;font-weight:700}
+.g{background:linear-gradient(90deg,#0a7fdc,#38b6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dots{display:flex;gap:6px;justify-content:center;margin-bottom:18px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--bar);transition:.3s}
+.dots i.on{background:linear-gradient(90deg,var(--ac),var(--ac2));width:24px;border-radius:6px}
+.pt{background:linear-gradient(120deg,#e3f4ff,#f3fbff);border:1px solid var(--line);padding:14px 16px;border-radius:16px;margin:10px 0;font-size:1rem;animation:slide .5s ease}
+@keyframes slide{from{opacity:0;transform:translateX(-24px)}}
+button{font:inherit;border:0;cursor:pointer;border-radius:30px;padding:13px 24px;color:#fff;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 8px 22px #1593ee44;transition:transform .15s}
+button:active{transform:scale(.95)}
+.tap{display:block;width:100%;margin-top:14px}
+.ghost{background:var(--bar);color:var(--ac);box-shadow:none;border:1px solid var(--line)}
+input[type=text]{width:100%;padding:14px 18px;border-radius:16px;border:2px solid var(--line);background:#f7fcff;color:var(--tx);font:inherit;outline:none;transition:.2s}
+input[type=text]:focus{border-color:var(--ac2);box-shadow:0 0 0 4px #38b6ff33}
+.err{margin-top:12px;padding:12px 14px;border-radius:14px;background:#ffe9ec;border:1px solid #ffb3bf;color:#b3203a;font-size:.92rem}
+.big{font-size:3rem;text-align:center;margin:4px 0 8px}
+.row{margin:14px 0;animation:slide .5s ease;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.info{flex:1;min-width:0}
+.lab{font-weight:600;font-size:1rem}
+.note{font-size:.84rem;color:var(--sub);margin-top:4px}
+.ring{position:relative;width:88px;height:88px;flex:none}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9;stroke-linecap:round}
+.ring .bg{stroke:var(--bar)}
+.ring .pr{stroke-dasharray:251.3;stroke-dashoffset:251.3;transition:stroke-dashoffset 1.5s cubic-bezier(.2,.9,.3,1.1)}
+.ring.over .pr{filter:drop-shadow(0 0 5px #38b6ffaa)}
+.ring .num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.ring .num b{font-size:1.15rem;color:var(--ac)}
+.ring .num small{font-size:.65rem;color:var(--sub)}
+.fav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fc{perspective:700px;height:112px;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.fc.on .fi{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;border:1px solid var(--line)}
+.fa{background:linear-gradient(135deg,#e3f4ff,#f7fcff);font-size:.9rem;color:var(--sub)}
+.fa b{font-size:2rem;display:block}
+.fb{transform:rotateY(180deg);background:linear-gradient(135deg,#bfe6ff,#e3f4ff);font-weight:600;color:var(--tx)}
+.fb small{font-weight:400;color:var(--sub);display:block;margin-bottom:4px}
+.fc.sky .fb{background:linear-gradient(135deg,#4cc3ff,#8fe0ff);color:#06304a}
+.fc.sky .fb small{color:#0b4a6e}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{background:var(--bar);color:var(--tx);box-shadow:none;padding:9px 14px;font-size:.9rem;border:1px solid var(--line)}
+.chip.on{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border-color:transparent}
+.chip.on::before{content:"✓ ";font-weight:700}
+.chip.all{border-color:var(--ac);color:var(--ac)}
+.chip.all.on{color:#fff}
+.polaroid{background:#fff;padding:12px 12px 16px;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 34px #1593ee33;transform:rotate(-3deg);margin:18px auto;max-width:300px;color:var(--tx);text-align:center}
+.polaroid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}
+.cap{margin-top:10px;font-weight:700;min-height:1.4em}
+.ph{aspect-ratio:1;border:3px dashed #38b6ff88;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:#f4fbff}
+.final{text-align:center;line-height:1.75;margin-top:8px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<main class="card" id="app"></main>
+<script>
+var S=[
+{t:"gate"},
+{t:"fav"},
+{q:"How is your friend? 🤔",pts:["😇 He is innocent","🤝 He is a gentleman","💛 He is a good human being"]},
+{t:"rate"},
+{q:"What do you like about your friend? 💭",pts:["Avan yaarkitayum easy-ah close aaga maatan🙅","Once close aanaa, avan alavuku vera yaaraiyum namaku pidikkaadhu 💞","Namma top-la avan dhaan irupan 👑"]},
+{q:"What is his best quality? 🏆",pts:["Mathavanga Namala Pathina Info Konja Naalula Marandhuruvaanga 🕰️","Avan marandha maari nadippan, aana ennaikum marakka maatan 🎭","ellathayum gnabagam vechirupan 🧠💎"]},
+{t:"chips"},
+{t:"final"}
+];
+var RATE=[
+{l:"Character 👑",v:110,n:"Gold level character"},
+{l:"Smile 😁",v:100,n:"He is a smile guy"},
+{l:"Hero 😎",v:105,n:"Handsome, as far as I’m concerned: 105!"},
+{l:"Color 🎨",v:102,n:"brown - That glow, though ✨"},
+{l:"Eyes 👀",v:103,n:"Small and so cute"},
+{l:"Walk Style 🚶",v:101,n:"Walks like a hero"},
+{l:"Dressing Style 👕",v:100,n:"Always on point"}
+];
+var FAV=[["🎬","Favourite Actor","Superstar"],["🎨","Favourite Color","Sky Blue","sky"],["🥤","Favourite Drink","Maaza"],["🍛","Favourite Food","Biryani with egg"],["👯","Best Friend","Me (Laxmi) 😉💙"]];
+var CH=["Best Friend 🫶","Sweet 🍬","Hero 🦸","Handsome 😎","Never forget 🔁","Gem 💎","Sunshine ☀️","Loyal 🐶","Smiley guy 😁","Cutie 🥰","Heart-touching 💗"];
+var i=0,app=document.getElementById('app'),name='Gokul',picked=[],photo='',cap='My Forever Best Friend 💫';
+function dots(){return '<div class="dots">'+S.map(function(_,k){return '<i class="'+(k==i?'on':'')+'"></i>'}).join('')+'</div>'}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function mk(t,c){var e=document.createElement('button');e.className=c||'tap';e.textContent=t;return e}
+function cnt(el,v){if(el._t)clearInterval(el._t);var c=0;el.textContent=0;el._t=setInterval(function(){c+=Math.ceil(v/40);if(c>=v){c=v;clearInterval(el._t)}el.textContent=c},35)}
+function next(){i++;render();window.scrollTo(0,0)}
+
+function render(){var s=S[i];
+ if(s.t=='gate')return gate();
+ if(s.t=='fav')return fav();
+ if(s.t=='rate')return rate();
+ if(s.t=='chips')return chips();
+ if(s.t=='final')return fin();
+ app.innerHTML=dots()+'<h1 class="g">'+s.q+'</h1><div id="b"></div>';
+ var b=document.getElementById('b'),n=0,btn=mk('Tap here 👆');b.appendChild(btn);
+ btn.onclick=function(){var d=document.createElement('div');d.className='pt';d.innerHTML=s.pts[n];b.insertBefore(d,btn);n++;if(n>=s.pts.length){btn.textContent='Next ➜';btn.onclick=function(){next()}}else btn.textContent='Tap for more 👆'}
+}
+
+function gate(){
+ app.innerHTML=dots()+'<div class="big">🎁</div><h1 class="g" style="text-align:center">What is your best friend’s name?</h1><input type="text" id="nm" placeholder="Best friend name…" autocomplete="off"><div id="er"></div><button class="tap" id="go">Start 💌</button>';
+ var nm=document.getElementById('nm');
+ function chk(){if(nm.value.trim().toLowerCase()==='gokul'){next()}else{var er=document.getElementById('er');er.innerHTML='';var d=document.createElement('div');d.className='err';d.textContent=nm.value.trim()?'🚫 Sorry! That’s not your best friend. Please type the correct name.':'⚠️ Please type your best friend’s name first!';er.appendChild(d)}}
+ document.getElementById('go').onclick=chk;
+ nm.onkeydown=function(e){if(e.key==='Enter')chk()}
+}
+
+function fav(){
+ app.innerHTML=dots()+'<h1 class="g">What are his favourites? 🎯</h1><div class="fav" id="fv"></div><div id="nx"></div>';
+ var fv=document.getElementById('fv'),done=0;
+ FAV.forEach(function(f){var c=document.createElement('div');c.className='fc '+(f[3]||'');c.innerHTML='<div class="fi"><div class="fa"><b>'+f[0]+'</b>'+f[1]+'</div><div class="fb"><small>'+f[1]+'</small>'+f[2]+'</div></div>';
+  c.onclick=function(){if(!c.classList.contains('on')){c.classList.add('on');done++;if(done==FAV.length){var nb=mk('Next ➜');nb.onclick=function(){next()};document.getElementById('nx').appendChild(nb)}}};fv.appendChild(c)});
+}
+
+function rate(){
+ app.innerHTML=dots()+'<h1 class="g">Rate your friend ✨</h1><div id="b"></div>';
+ var b=document.getElementById('b'),n=0,btn=mk('Next rating 👆');b.appendChild(btn);
+ btn.onclick=function(){var x=RATE[n],r=document.createElement('div'),gid='gr'+n;
+  r.className='row';
+  r.innerHTML='<div class="info"><div class="lab">'+x.l+'</div><div class="note">'+x.n+'</div></div>'+
+   '<div class="ring"><svg viewBox="0 0 100 100"><defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe0ff"/><stop offset="1" stop-color="#1593ee"/></linearGradient></defs><circle class="bg" cx="50" cy="50" r="40"/><circle class="pr" cx="50" cy="50" r="40" stroke="url(#'+gid+')"/></svg><div class="num"><b>0</b><small>/100</small></div></div>';
+  b.insertBefore(r,btn);
+  var pr=r.querySelector('.pr'),rg=r.querySelector('.ring'),lb=r.querySelector('.num b');
+  var run=function(){pr.style.transition='none';pr.style.strokeDashoffset=251.3;rg.classList.remove('over');void pr.getBoundingClientRect();pr.style.transition='';setTimeout(function(){pr.style.strokeDashoffset=0;if(x.v>100)rg.classList.add('over')},30);cnt(lb,x.v)};
+  run();r.onclick=run;
+  n++;if(n>=RATE.length){btn.textContent='Next ➜';btn.onclick=function(){next()}}
+ }
+}
+
+function chips(){
+ app.innerHTML=dots()+'<h1 class="g">Describe him in one word 💬</h1><div class="chips" id="cs"></div><div id="nx"></div>';
+ var cs=document.getElementById('cs'),els=[];
+ function sync(){picked=[];els.forEach(function(e){if(e.classList.contains('on'))picked.push(e.dataset.t)});al.classList.toggle('on',picked.length==CH.length)}
+ var al=mk('All 🌟','chip all');al.onclick=function(){var on=!al.classList.contains('on');els.forEach(function(x){x.classList.toggle('on',on)});sync()};cs.appendChild(al);
+ CH.forEach(function(c){var e=mk(c,'chip');e.dataset.t=c;e.onclick=function(){e.classList.toggle('on');sync()};els.push(e);cs.appendChild(e)});
+ var nb=mk('Next ➜');nb.onclick=function(){next()};document.getElementById('nx').appendChild(nb)
+}
+
+function fin(){
+ app.innerHTML=dots()+'<h1 class="g" style="text-align:center">One last photo 📸</h1><input type="file" id="fl" accept="image/*" class="hide"><div style="text-align:center"><button id="up">📷 Choose photo</button></div><input type="text" id="cp" placeholder="Type a caption…" value="'+esc(cap)+'" style="margin-top:14px"><div class="polaroid"><div id="ph" class="ph">🧑</div><div class="cap" id="cc"></div></div><div class="final" id="msg"></div><div style="text-align:center;margin-top:14px"><button class="ghost" id="rp">🔁 Replay</button></div>';
+ var cc=document.getElementById('cc');cc.textContent=cap;
+ function put(){var p=document.getElementById('ph'),im=document.createElement('img');im.id='ph';im.src=photo;im.alt='Gokul';p.replaceWith(im)}
+ if(photo)put();
+ function msg(){var q=picked.length?'<br><span style="color:var(--sub)">You are:</span> <b class="g">'+picked.map(esc).join(' • ')+'</b>':'';document.getElementById('msg').innerHTML='<b>'+esc(name)+'</b>, you are truly a good soul 💛<br>No matter how long it’s been, I’ll never forget you.<br>Friendship forever! 🫶'+q}
+ document.getElementById('up').onclick=function(){document.getElementById('fl').click()};
+ document.getElementById('fl').onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){photo=r.result;put();msg()};r.readAsDataURL(f)};
+ document.getElementById('cp').oninput=function(e){cap=e.target.value;cc.textContent=cap};
+ document.getElementById('rp').onclick=function(){i=0;picked=[];render()};
+ msg()
+}
+render();
+</script>
+</body>
+</html>
