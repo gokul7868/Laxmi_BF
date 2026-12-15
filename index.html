@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -90,7 +91,7 @@ var RATE=[
 ];
 var FAV=[["🎬","Favourite Actor","Superstar"],["🎨","Favourite Color","Sky Blue","sky"],["🥤","Favourite Drink","Maaza"],["🍛","Favourite Food","Biryani with egg"],["👯","Best Friend","Me (Laxmi) 😉💙"]];
 var CH=["Best Friend 🫶","Sweet 🍬","Hero 🦸","Handsome 😎","Never forget 🔁","Gem 💎","Sunshine ☀️","Loyal 🐶","Smiley guy 😁","Cutie 🥰","Heart-touching 💗"];
-var i=0,app=document.getElementById('app'),name='Gokul',picked=[],photo='',cap='My Forever Best Friend 💫';
+var i=0,app=document.getElementById('app'),name='Gokul',picked=[],photo=localStorage.getItem('bestFriendPhoto')||'',cap='My Forever Best Friend 💫';
 function dots(){return '<div class="dots">'+S.map(function(_,k){return '<i class="'+(k==i?'on':'')+'"></i>'}).join('')+'</div>'}
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
 function mk(t,c){var e=document.createElement('button');e.className=c||'tap';e.textContent=t;return e}
@@ -154,7 +155,7 @@ function fin(){
  if(photo)put();
  function msg(){var q=picked.length?'<br><span style="color:var(--sub)">You are:</span> <b class="g">'+picked.map(esc).join(' • ')+'</b>':'';document.getElementById('msg').innerHTML='<b>'+esc(name)+'</b>, you are truly a good soul 💛<br>No matter how long it’s been, I’ll never forget you.<br>Friendship forever! 🫶'+q}
  document.getElementById('up').onclick=function(){document.getElementById('fl').click()};
- document.getElementById('fl').onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){photo=r.result;put();msg()};r.readAsDataURL(f)};
+ document.getElementById('fl').onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){photo=r.result;localStorage.setItem('bestFriendPhoto',photo);put();msg()};r.readAsDataURL(f)};
  document.getElementById('cp').oninput=function(e){cap=e.target.value;cc.textContent=cap};
  document.getElementById('rp').onclick=function(){i=0;picked=[];render()};
  msg()
